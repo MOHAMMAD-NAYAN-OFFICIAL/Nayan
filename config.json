@@ -10,11 +10,11 @@
     "message": "W8"
   },
   "latest": {
-    "version": "1.0.6",
-    "versionCode": 49,
+    "version": "1.0.7",
+    "versionCode": 50,
     "apkUrl": "https://nayan-downloader.vercel.app/",
     "apkDl": "https://nayan-downloader.vercel.app/download",
-    "note": "• YouTube response now fast\n• Video title now copyable — tap the title or the Copy Title button"
+    "note": "• YouTube: all qualities up to 4K + MP3 320\n• Background Play — listen with screen off\n• Terabox videos play inside the app\n• Report button in the header"
   },
   "api": {
     "baseUrl": "https://nayan-video-downloader.vercel.app",
