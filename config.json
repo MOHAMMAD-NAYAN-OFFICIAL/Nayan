@@ -18,7 +18,7 @@
   },
   "api": {
     "baseUrl": "https://nayan-video-downloader.vercel.app",
-    "vpsUrl": "http://93.115.106.210:6007"
+    "vpsUrl": "http://85.208.9.224:6007"
   },
   "updatedAt": "2026-12-12T05:21:00.000Z"
 } 
